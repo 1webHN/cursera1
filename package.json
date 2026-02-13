@@ -1,7 +1,26 @@
 {
-    "name": "modulo 1",
-    "version": "1.0,0",
-    "scripts":{
-    "dev":"lite-server"
+    "name": "modulo-1",
+    "scripts": {
+        "dev": "lite-server"
+    },
+    "version": "1.0.0",
+    "description": "\"#proyecto modulo 1\" \r \"*Este es mi proyecto en cursiva para la tarea.*\"",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/1webHN/cursera1.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/1webHN/cursera1/issues"
+    },
+    "homepage": "https://github.com/1webHN/cursera1#readme",
+    "devDependencies": {
+        "bootstrap": "^4.6.2",
+        "jquery": "^3.7.1",
+        "lite-server": "^2.6.1",
+        "popper.js": "^1.16.1"
     }
 }

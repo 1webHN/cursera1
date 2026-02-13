@@ -3,53 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>modulo 1 Mi Proyecto</title>
-        <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <title>modulo 1</title>
+     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
         <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-       <nav class="navbar navbar-dark bg-dark mb-4">
-        <div class="container">
-            <a class="navbar-brand" href="#">Guía de Hoteles</a>
-        </div>
-    </nav>
+    <div class="jumbotron text-center">
+        <h1>Mitienda online</h1>
+        <p>Productos de calidad para ti</p>
+    </div>
 
-    <main class="container">
+    <div class="container mb-5">
         <div class="row">
-            <div class="col-12 text-center mb-4">
-                <h1>Nuestros Hoteles</h1>
-                <p class="lead">Encuentra el mejor lugar para tu descanso.</p>
+            <div class="col">
+                <h3>Calidad</h3>
+                <p>Productos fabricados con los mejores materiales.</p>
+
+                <h3>Precio</h3>
+                <p>Precios accesibles para todos los clientes.</p>
+
+                <h3>Envio</h3>
+                <p>Envios rapidos a todo el pais.</p>
             </div>
         </div>
+    </div>
 
-        <div class="row justify-content-center">
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Hotel">
-                    <div class="card-body">
-                        <h5 class="card-title">Hotel Paraíso</h5>
-                        <p class="card-text">Un lugar increíble frente al mar.</p>
-                        <a href="#" class="btn btn-primary">Ver detalles</a>
-                    </div>
+    <div class="container mb-5">
+        <h2 class="text-center mb-4">Nuestros Productos</h2>
+
+        <div class="row d-flex">
+            <div class="col-mb-4 product-card">
+                <h4>Producto 1</h4>
+                <p>Descripcion.</p>
+                <Button class="btn btn-primary">Comprar</Button>
+            </div>
+            <div class="col-mb-4 product-card">
+                <h4>Producto 2</h4>
+                <p>Descripcion.</p>
+                <Button class="btn btn-primary">Comprar</Button>
+            </div>
+            <div class="col-mb-4 product-card">
+                <h4>Producto 3</h4>
+                <p>Descripcion.</p>
+                <Button class="btn btn-primary">Comprar</Button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white p-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-start">
+                    <h5>Comercio</h5>
+                    <address>Calle Principal #123<br>
+                    Ciudad, Pais
+                </address>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <h5>Redes Sociales</h5>
+                    <p>Facebook | Instagram | Twitter</p>
+                </div>
+
+                <div class="col-md-4 text-end">
+                    <h5>Contacto</h5>
+                    <p>correo@tienda.com</p>
                 </div>
             </div>
         </div>
-    </main>
-
-    <footer class="container d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
-        <div class="col-md-4 d-flex align-items-center">
-            <span class="text-muted">© 2026 Guía de Hoteles, Inc. Wendy</span>
-        </div>
-
-        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
-            <li class="ms-3"><a class="text-muted" href="#">Facebook</a></li>
-            <li class="ms-3"><a class="text-muted" href="#">Instagram</a></li>
-            <li class="ms-3"><a class="text-muted" href="#">Twitter</a></li>
-        </ul>
     </footer>
     
     <script src="node_modules/jquery/dist/jquery.min.js"></script>
     <script src="node_modules/popper.js/dist/popper.min.js"></script>
     <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
 </body>
 </html>

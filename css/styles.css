@@ -1,0 +1,11 @@
+.product-card{
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: #efefef;
+}
+.product-card h4{
+    color: #007bff;
+}
